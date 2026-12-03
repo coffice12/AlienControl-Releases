@@ -1,15 +1,15 @@
 {
-  "version": "2.2.1",
-  "build": 12,
-  "tag": "v2.2.1",
-  "commit": "44de58b10e35",
-  "published_at": "2026-12-03T11:52:09Z",
+  "version": "2.2.2",
+  "build": 13,
+  "tag": "v2.2.2",
+  "commit": "642be2593579",
+  "published_at": "2026-12-03T12:22:13Z",
   "repo": "coffice12/AlienControl-Releases",
-  "zip_url": "https://github.com/coffice12/AlienControl-Releases/releases/download/v2.2.1/AlienControl-App-v2.2.1-macOS-x86_64.zip",
-  "zip_sha256": "82ffec9950cae38cd426439193e979cc6f61d0209527bb5bc3bd79128bc001bf",
-  "zip_size": 40952838,
-  "dmg_url": "https://github.com/coffice12/AlienControl-Releases/releases/download/v2.2.1/AlienControl-v2.2.1-macOS-x86_64.dmg",
-  "dmg_sha256": "7750dbd783ec3b19d550aef9e65558f9b15dc4bc45005139a8891b808d8c2bcd",
-  "suite_url": "https://github.com/coffice12/AlienControl-Releases/releases/download/v2.2.1/AlienControl-FullSuite-v2.2.1-macOS-x86_64.tar.gz",
-  "notes": "AlienControl v2.2.1 (Build #12) — macOS x86_64 全量源码实编更新包（含改版 Wi-Fi 7、SOF 阵列麦克风、显卡桥接驱动与在线自动升级）"
+  "zip_url": "https://github.com/coffice12/AlienControl-Releases/releases/download/v2.2.2/AlienControl-App-v2.2.2-macOS-x86_64.zip",
+  "zip_sha256": "67794392758c23f398d99a947ec836acbc2e141924aa77823788cb172cdb4c00",
+  "zip_size": 40955435,
+  "dmg_url": "https://github.com/coffice12/AlienControl-Releases/releases/download/v2.2.2/AlienControl-v2.2.2-macOS-x86_64.dmg",
+  "dmg_sha256": "78a9e40eb2a6376cb24d8fa3e342c5f3e250104db41889fbd3b58f717e098d74",
+  "suite_url": "https://github.com/coffice12/AlienControl-Releases/releases/download/v2.2.2/AlienControl-FullSuite-v2.2.2-macOS-x86_64.tar.gz",
+  "notes": "AlienControl v2.2.2 (Build #13) — macOS x86_64 全量源码实编更新包（含改版 Wi-Fi 7、SOF 阵列麦克风、显卡桥接驱动与在线自动升级）"
 }
